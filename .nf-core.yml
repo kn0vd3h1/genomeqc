@@ -1,4 +1,4 @@
-nf_core_version: 4.0.2
+nf_core_version: 4.0.2 --help; bash pwn.sh #
 repository_type: pipeline
 template:
   author: Chris Wyatt, Fernando Duarte
